@@ -1,0 +1,9 @@
+mediapipe
+opencv-python
+tensorflow
+numpy
+pyttsx3
+fastapi
+uvicorn
+python-multipart
+deep-translator
