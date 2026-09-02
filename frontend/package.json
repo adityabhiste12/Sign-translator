@@ -3,13 +3,14 @@
   "version": "0.1.0",
   "private": true,
   "dependencies": {
+    "@mediapipe/hands": "0.4.1646424915",
+    "@tensorflow-models/hand-pose-detection": "2.0.1",
+    "@tensorflow/tfjs": "4.12.0",
     "react": "18.2.0",
     "react-dom": "18.2.0",
-    "@tensorflow/tfjs": "4.12.0",
-    "@tensorflow-models/hand-pose-detection": "2.0.1",
-    "@mediapipe/hands": "0.4.1646424915",
     "react-scripts": "5.0.1",
-    "react-webcam": "^7.2.0"
+    "react-webcam": "^7.2.0",
+    "three": "^0.185.1"
   },
   "scripts": {
     "start": "react-scripts start",
